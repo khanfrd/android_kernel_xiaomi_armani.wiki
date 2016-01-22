@@ -1,4 +1,14 @@
-**Neon v1 [2016/01/10]:**
+**Neon v2 [22/01/2016]:**
+
+* Switch to SaberMod 5.3 toolchain for now
+* Sync with newly Armani dev Cm-13.0 branch
+* Rebase with latest CAF TAG LA.BF.1.1.3_rb1.8
+* Upstream to 3.4.108 (will stick with this for now)
+* Enable Neon Mode
+* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0)
+
+
+**Neon v1 [16/01/2016]:**
 
 * First Release
 * Compile with Christopher83's Linaro GCC 4.9 Toolchain
