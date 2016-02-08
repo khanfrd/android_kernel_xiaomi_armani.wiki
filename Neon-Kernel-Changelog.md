@@ -1,3 +1,16 @@
+**Neon v3 [09/02/2016]:**
+* Compile with Christopher Linaro GCC 5.2 Toolchain (Gonna Stick with it for a While)
+* Sync Armani dev
+* Add & Switch to Intelli Plug for now
+* Add WakeLock Toggle
+* Add Adaptive LMK & Memory Pressure
+* Process Reclaim
+* Scheduler & Binder Updates
+* Tweak the custom boot script a little
+* Some misc changes here and there
+* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+
+
 **Neon v2 [22/01/2016]:**
 
 * Switch to SaberMod 5.3 toolchain for now
