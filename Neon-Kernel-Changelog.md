@@ -1,12 +1,14 @@
 **Neon v3 [09/02/2016]:**
 * Compile with Christopher Linaro GCC 5.2 Toolchain (Gonna Stick with it for a While)
 * Sync Armani dev
+* Add Yankdemand Yankactive Governors
 * Fix off charge bug thanks to hemantbeast for headup
 * Add & Switch to Intelli Plug for now
 * Add WakeLock Toggle
 * Add Adaptive LMK & Memory Pressure
 * Process Reclaim
 * Scheduler & Binder Updates
+* LZ4 compression
 * Tweak the custom boot script a little
 * Some misc changes here and there
 * Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
