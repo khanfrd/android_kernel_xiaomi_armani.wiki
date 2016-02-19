@@ -1,3 +1,15 @@
+**Neon v4 [xx/02/2016]:**
+* Add franciscofranco thermal
+* Cpufreq updates (check commits for details)
+* Simple GPU Algorithm
+* MSM Hotplug is back (Now both intelli/MSM is available)
+* Remove Touch boost from Intelli Plug
+* Add and Update Governors : Ondemand,Conservative,Impulse,smartmax and intellidemand
+* Some Fixes
+* Add Optimization From JustArchi
+* Misc Updates
+* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+
 **Neon v3 [09/02/2016]:**
 * Compile with Christopher Linaro GCC 5.2 Toolchain (Gonna Stick with it for a While)
 * Sync Armani dev
