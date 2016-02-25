@@ -1,4 +1,4 @@
-**Neon v4 [xx/02/2016]:**
+**Neon v4 [23/02/2016]:**
 * Rebase on Latest CAF TAG LA.BF.1.1.3_rb1.10
 * Add franciscofranco thermal
 * Cpufreq updates (check commits for details)
