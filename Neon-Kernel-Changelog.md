@@ -1,3 +1,16 @@
+**Neon v4 [22/04/2016]:**
+* Rebase on Latest CAF TAG LA.BF.1.1.3-01310-8x26.0
+* Upstream to latest 3.4.111
+* Moved to SaberMod 4.9 toolchain 
+* Add franciscofranco Sound Control
+* Savoca Kcal
+* Add Doubletap2wake for ft5x06 only @thewisenerd
+* Removed Process Reclaim
+* Removed Adaptive LMK & Memory Pressure
+* Misc Updates
+* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+
+
 **Neon v4 [23/02/2016]:**
 * Rebase on Latest CAF TAG LA.BF.1.1.3_rb1.10
 * Add franciscofranco thermal
@@ -10,6 +23,7 @@
 * Add Optimization From JustArchi
 * Misc Updates
 * Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+
 
 **Neon v3 [09/02/2016]:**
 * Compile with Christopher Linaro GCC 5.2 Toolchain (Gonna Stick with it for a While)
@@ -28,7 +42,6 @@
 
 
 **Neon v2 [22/01/2016]:**
-
 * Switch to SaberMod 5.3 toolchain for now
 * Sync with newly Armani dev Cm-13.0 branch
 * Rebase with latest CAF TAG LA.BF.1.1.3_rb1.8
@@ -38,7 +51,6 @@
 
 
 **Neon v1 [16/01/2016]:**
-
 * First Release
 * Compile with Christopher83's Linaro GCC 4.9 Toolchain
 * Based On Armani-dev CM-13.0 Brnach
