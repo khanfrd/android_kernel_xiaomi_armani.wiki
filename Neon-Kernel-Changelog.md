@@ -1,4 +1,16 @@
-**Neon v4 [22/04/2016]:**
+**Neon v6 [22/04/2016]:**
+* Sync With Armani Dev
+* Zram Updates
+* Major Cleanup in source
+* Update Hotplugs (intelli/MSM) to latest from Neobuddy Shamu
+* Remove Simple GPU Algorithm
+* Add Adreno idler
+* remove Powersuspend and moved to state notifier
+* Tune and move boot script to system (now user can edit easily)
+* Misc Updates
+* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+
+**Neon v5 [22/04/2016]:**
 * Rebase on Latest CAF TAG LA.BF.1.1.3-01310-8x26.0
 * Upstream to latest 3.4.111
 * Moved to SaberMod 4.9 toolchain 
