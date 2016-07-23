@@ -1,25 +1,22 @@
 **Neon v7 [24/07/2016]:**
-Upstream to 3.4.112
-Add DroidDrive support
-Remove Fransisco thermal
-Add Simple Thermal by Sultanxda
-Add and enable ZCACHE/CLEANCACHE/ZBUD/KSM (Multi Zip)
-Add and enable BALANCE_ANON_FILE_RECLAIM (Multi Zip)
-USB fast charge (max limit to 1000mA)
-Add lz4 Cryptographic API 
-Enable unaligned memory access
-Add optimized SHA-256/224
-Add support for LZ4-compressed kernel
-Enable CRYPTO_SHA256_ARM 
-Enable memory resource controller swap extension
-Remove JustArchi optimization
-Use Os flag instead O2
-removed msm_hsic_host sensor_ind wakelock toggles
-Misc changes
+* Upstream to 3.4.112
+* Add DroidDrive support
+* Remove Fransisco thermal
+* Add Simple Thermal by Sultanxda
+* Add and enable ZCACHE/CLEANCACHE/ZBUD/KSM (Multi Zip)
+* Add and enable BALANCE_ANON_FILE_RECLAIM (Multi Zip)
+* USB fast charge (max limit to 1000mA)
+* Add lz4 Cryptographic API 
+* Enable unaligned memory access
+* Add optimized SHA-256/224
+* Add support for LZ4-compressed kernel
+* Enable CRYPTO_SHA256_ARM 
+* Enable memory resource controller swap extension
+* Remove JustArchi optimization
+* Use Os flag instead O2
+* removed msm_hsic_host sensor_ind wakelock toggles
+* Misc changes
 * Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.xx)
-
-355306065425029
-
 
 
 **Neon v6 [22/04/2016]:**
