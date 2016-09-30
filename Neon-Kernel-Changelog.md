@@ -1,4 +1,4 @@
-**Neon v7 [30/09/2016]:**
+**Neon v8 [30/09/2016]:**
 * Sync with armani-dev
 * Added fsync on/off support
 * Add Exfat support
