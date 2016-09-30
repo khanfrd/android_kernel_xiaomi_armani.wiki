@@ -1,3 +1,18 @@
+**Neon v7 [30/09/2016]:**
+* Sync with armani-dev
+* Added fsync on/off support
+* Add Exfat support
+* Disable tracing support
+* JustArchi optimization back!
+* Major cleanup in source :
+* Remove msm hotplug (only intelli plug now)
+* Removed Simple Thermal
+* And added back franciscofranco thermal
+* Removed zcache and stuff
+* some other unnecessary changes
+* And no more bootloop 
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
+
 **Neon v7 [24/07/2016]:**
 * Upstream to 3.4.112
 * Add DroidDrive support
@@ -16,7 +31,7 @@
 * Use Os flag instead O2
 * removed msm_hsic_host sensor_ind wakelock toggles
 * Misc changes
-* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.xx)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 
 **Neon v6 [22/04/2016]:**
@@ -29,7 +44,7 @@
 * remove Powersuspend and moved to state notifier
 * Tune and move boot script to system (now user can edit easily)
 * Misc Updates
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 **Neon v5 [22/04/2016]:**
 * Rebase on Latest CAF TAG LA.BF.1.1.3-01310-8x26.0
@@ -41,7 +56,7 @@
 * Removed Process Reclaim
 * Removed Adaptive LMK & Memory Pressure
 * Misc Updates
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 
 **Neon v4 [23/02/2016]:**
@@ -55,7 +70,7 @@
 * Some Fixes
 * Add Optimization From JustArchi
 * Misc Updates
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 
 **Neon v3 [09/02/2016]:**
@@ -71,7 +86,7 @@
 * LZ4 compression
 * Tweak the custom boot script a little
 * Some misc changes here and there
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0x)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 
 **Neon v2 [22/01/2016]:**
@@ -80,7 +95,7 @@
 * Rebase with latest CAF TAG LA.BF.1.1.3_rb1.8
 * Upstream to 3.4.108 (will stick with this for now)
 * Enable Neon Mode
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
 
 
 **Neon v1 [16/01/2016]:**
@@ -93,4 +108,4 @@
 * Add support for scheduling mmcqd on idle CPU
 * Frandom
 * Entropy tweaks and other optimization
-* Rest [Here](https://github.com/khanfrd/Neon_Kernel/commits/cm-13.0)
+* Rest [Here](https://github.com/khanfrd/android_kernel_xiaomi_armani/commits/cm-13.0)
